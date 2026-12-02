@@ -14,6 +14,7 @@ household blankets and towels.
 | [Fitting procedure](testing/FITTING.md) | Data preparation, geometry inputs, fitting and plot reproduction. |
 | [Model checks](testing/MODEL_CHECKS.md) | Pressure linearity and measured versus predicted multi-material performance. |
 | [Fit coefficients](testing/coefficients.json) | Published per-layer coefficients at 0.3 and 0.5 µm, keyed by material then particle size, with measured velocity ranges. |
+| [Materials summary](testing/materials_summary.csv) | Export of the "Materials summary" tab of the DIY PAPR Testing sheet (2 Dec 2026): resistance, logs and QF (kPa⁻¹) at 0.3 and 0.5 µm for 9 bulk household media (per cm) and 12 vacuum bags, filters and mask layers (per layer). No masses or basis weights were recorded for any material. |
 | [0.5 µm fits](testing/RESULTS_0.5um.md) | Notes on the 0.5 µm entries. |
 | [Fit plots](testing/plots/) | Filtration, pressure and combined-material comparisons. |
 
