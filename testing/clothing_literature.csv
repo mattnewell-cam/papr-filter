@@ -57,3 +57,15 @@ Cooper 1981 NUREG/CR-2272,shirt 60/40 cotton/polyester (thread count 46x45 per i
 Cooper 1981 NUREG/CR-2272,shirt 60/40 cotton/polyester (thread count 46x45 per inch),8,0.884,1.5,25.3,1.339,27,10.8,Table 2.4 and dp table
 Cooper 1981 NUREG/CR-2272,shirt 60/40 cotton/polyester (thread count 46x45 per inch),8,0.884,5,28.3,1.395,90,3.7,Table 2.4 and dp table
 Cooper 1981 NUREG/CR-2272,shirt 60/40 cotton/polyester (thread count 46x45 per inch),8,0.884,15,45.7,1.842,291,2.1,Table 2.4 and dp table
+Price 1985 NUREG/CR-3537,shirt 60/40 cotton/polyester (thread count 46x45 per inch),8,0.25,1.5,38.1,1.615,26,18.44,"Tables II-VI, dry; neutralised aerosol"
+Price 1985 NUREG/CR-3537,shirt 60/40 cotton/polyester (thread count 46x45 per inch),8,0.25,5,31.7,1.463,89,4.28,"Tables II-VI, dry; neutralised aerosol"
+Price 1985 NUREG/CR-3537,shirt 60/40 cotton/polyester (thread count 46x45 per inch),8,0.25,15,24.5,1.324,321,0.88,"Tables II-VI, dry; neutralised aerosol"
+Price 1985 NUREG/CR-3537,cotton sheet 87x74 per inch,12,0.25,1.5,43.5,1.771,37,15.44,"Tables II-VI, dry; neutralised aerosol"
+Price 1985 NUREG/CR-3537,cotton sheet 87x74 per inch,12,0.25,5,32.9,1.491,123,3.25,"Tables II-VI, dry; neutralised aerosol"
+Price 1985 NUREG/CR-3537,cotton sheet 87x74 per inch,12,0.25,15,26.7,1.365,420,0.74,"Tables II-VI, dry; neutralised aerosol"
+Price 1985 NUREG/CR-3537,cotton handkerchief 57x64 per inch,10,0.25,1.5,44.0,1.786,35,16.57,"Tables II-VI, dry; neutralised aerosol"
+Price 1985 NUREG/CR-3537,cotton handkerchief 57x64 per inch,10,0.25,5,29.8,1.425,119,2.97,"Tables II-VI, dry; neutralised aerosol"
+Price 1985 NUREG/CR-3537,cotton handkerchief 57x64 per inch,10,0.25,15,24.5,1.325,418,0.67,"Tables II-VI, dry; neutralised aerosol"
+Mirrielees 2021,cotton bandana,2,0.3,4.3,18.0,1.22,34,5.84,dp read by eye off Fig 4 (mm H2O); penetration Fig 3/Table 2
+Mirrielees 2021,cotton bandana,2,0.3,13,49.0,1.961,328,2.05,dp read by eye off Fig 4 (mm H2O); penetration Fig 3/Table 2
+Mirrielees 2021,cotton bandana,2,0.3,0.72,16,1.19,,,"penetration 84% (Table 1); dp too close to zero on Fig 4 to read, so no QF"
