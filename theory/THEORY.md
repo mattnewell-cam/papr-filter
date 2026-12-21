@@ -384,10 +384,24 @@ d_f^(−2) while capture only grows as d_f^(−5/3); in interception finer fibre
 The MPPS independence is not a coincidence — it is the crossover between the two, which is
 what "most penetrating" means.
 
-**This does not make fibre diameter irrelevant.** A finer medium moves its MPPS down, so
+**This does not make fibre diameter irrelevant (reviewed 21 Dec 2026, `fibre_diameter_review/README.md`).**
+The d_f^0 row compares each medium at its own MPPS, which moves as d_f^½·v^−¼. At one fixed
+particle size, published data on uncharged media with 1–35 µm fibres gives:
+
+| particle | measured QF ∝ | 95% interval | theory |
+|---|---|---|---|
+| 0.3 µm | d_f^−0.02 | −0.34 to +0.16 | d_f^+0.05 |
+| 0.45–0.7 µm | d_f^−0.52 | −0.75 to −0.02 | d_f^−0.48 |
+| 0.8–1.3 µm | d_f^−0.72 | −1.20 to −0.07 | d_f^−0.69 |
+
+So diameter does not matter at 0.3 µm, and at 1 µm finer is better: 5 µm fibre has about 2.7× the QF
+of 20 µm at the 5–31 cm/s those tests used. In theory the gap shrinks to ×1.5 at PAPR velocities
+(1.2 cm/s). Below ~1.5 µm, finer is better at 0.3 µm too. Fibreglass's advantage over
+blankets at 0.3 µm comes from its solidity (0.4% against 2–9%), not its diameter.
+
+The mechanism: a finer medium moves its MPPS down, so
 for a fixed particle size of interest a fine-fibre medium can be operating on the
-interception side of its own MPPS, where QF ∝ d_f^(−1). If the sizes we care about landed
-there, the d_f^(1/3) verdict would flip in favour of fine fibres.
+interception side of its own MPPS, where QF ∝ d_f^(−1). At 1 µm, 2–10 µm fibres are there.
 
 **Correction (2026-09-25): the household-cloth MPPS is not ~600 nm.** This section
 previously put meltblown at 100–300 nm against ~600 nm for household cloth. Measurement
@@ -398,7 +412,7 @@ these fabrics' MPPS is **at or below 0.3 µm** — the counter's smallest channe
 20 µm fibre idealisation; real fleece and napped blanket carry a wide diameter
 distribution with fine surface fibres, and interception scales as (d_p/d_f)².
 
-**Our mask data does not show that happening.** Interception is velocity-independent, so a
+**At 0.3 µm our mask data does not show that happening.** Interception is velocity-independent, so a
 medium in interception territory would show log PF flat against v. The IIR mask sweep
 (`Mask & MERV` tab of the testing sheet; 1–3 µm meltblown; PF at 0.3 µm over 5.1–54 cm/s)
 fits D·v^−α + C with α pinned at the 2/3 cap — the full diffusion exponent — and an
