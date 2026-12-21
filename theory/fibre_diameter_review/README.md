@@ -32,7 +32,7 @@ glass papers vs 15.5 µm polyester, −1.19; Wong 1953 glass mats, 3.5–9.6 µm
 solidity varies 0.06–0.25) and Frising 2004 (2 media, SEM labels look swapped). Tables checked against page images: Scurrah
 3.8, 3.9, A2.2, A2.3; Japuntich 5.1; one page of Wong's Table 6. Everything else is as transcribed by the search agents.
 Japuntich does not state the polyester's charge; any charge would raise the coarse fibre's QF and hide the effect.
-Excluding low velocities matters: at ≤ 12 cm/s only, the 1 µm interval widens to −1.07 to +0.94. No source that varies
+High velocities carry much of it: at ≤ 12 cm/s only, the 1 µm interval widens to −1.07 to +0.94. No source that varies
 diameter covers 1 µm below 5 cm/s; theory at 1.2 cm/s gives 5 µm fibre ×1.5 over 20 µm there, against ×2.1 at 5 cm/s.
 
 ## Theory
