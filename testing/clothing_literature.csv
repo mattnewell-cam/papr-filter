@@ -1,0 +1,48 @@
+source,material,layers,particle_um,v_cm_s,efficiency_pct,PF,dp_Pa,QF_per_kPa_ln,how_obtained
+Drewnick 2021,cotton jersey 265 g/m2,2,0.5,2.8,34.0,1.515,77.2,5.38,efficiency read by eye off Fig 4c; dp from Table S2 fit
+Drewnick 2021,cotton jersey 265 g/m2,2,0.5,5.3,31.0,1.449,130.5,2.84,efficiency read by eye off Fig 4c; dp from Table S2 fit
+Drewnick 2021,cotton jersey 265 g/m2,2,0.5,9.1,28.5,1.399,202.6,1.66,efficiency read by eye off Fig 4c; dp from Table S2 fit
+Drewnick 2021,cotton jersey 265 g/m2,2,0.5,12.9,29.0,1.408,268.7,1.27,efficiency read by eye off Fig 4c; dp from Table S2 fit
+Drewnick 2021,cotton jersey 265 g/m2,2,0.5,25.4,37.0,1.587,464.0,1.0,efficiency read by eye off Fig 4c; dp from Table S2 fit
+Drewnick 2021,polyester 213 g/m2,2,0.5,2.8,13.0,1.149,19.3,7.21,efficiency read by eye off Fig 4c; dp from Table S2 fit
+Drewnick 2021,polyester 213 g/m2,2,0.5,5.3,10.0,1.111,37.5,2.81,efficiency read by eye off Fig 4c; dp from Table S2 fit
+Drewnick 2021,polyester 213 g/m2,2,0.5,9.1,9.0,1.099,67.1,1.4,efficiency read by eye off Fig 4c; dp from Table S2 fit
+Drewnick 2021,polyester 213 g/m2,2,0.5,12.9,8.0,1.087,98.3,0.85,efficiency read by eye off Fig 4c; dp from Table S2 fit
+Drewnick 2021,polyester 213 g/m2,2,0.5,25.4,14.5,1.17,207.9,0.75,efficiency read by eye off Fig 4c; dp from Table S2 fit
+Drewnick 2021,molleton 182 g/m2,2,0.5,2.8,38.0,1.613,19.5,24.53,efficiency read by eye off Fig 4c; dp from Table S2 fit
+Drewnick 2021,molleton 182 g/m2,2,0.5,5.3,31.0,1.449,37.5,9.9,efficiency read by eye off Fig 4c; dp from Table S2 fit
+Drewnick 2021,molleton 182 g/m2,2,0.5,9.1,30.5,1.439,66.5,5.47,efficiency read by eye off Fig 4c; dp from Table S2 fit
+Drewnick 2021,molleton 182 g/m2,2,0.5,12.9,25.5,1.342,96.8,3.04,efficiency read by eye off Fig 4c; dp from Table S2 fit
+Drewnick 2021,molleton 182 g/m2,2,0.5,25.4,29.0,1.408,201.9,1.7,efficiency read by eye off Fig 4c; dp from Table S2 fit
+Drewnick 2021,cotton woven 139 g/m2,2,0.5,2.8,9.0,1.099,12.2,7.74,efficiency read by eye off Fig 4c; dp from Table S2 fit
+Drewnick 2021,cotton woven 139 g/m2,2,0.5,5.3,8.0,1.087,24.2,3.45,efficiency read by eye off Fig 4c; dp from Table S2 fit
+Drewnick 2021,cotton woven 139 g/m2,2,0.5,9.1,8.0,1.087,44.9,1.86,efficiency read by eye off Fig 4c; dp from Table S2 fit
+Drewnick 2021,cotton woven 139 g/m2,2,0.5,12.9,9.0,1.099,67.7,1.39,efficiency read by eye off Fig 4c; dp from Table S2 fit
+Drewnick 2021,cotton woven 139 g/m2,2,0.5,25.4,19.5,1.242,152.1,1.43,efficiency read by eye off Fig 4c; dp from Table S2 fit
+Drewnick 2021,cotton jersey 265 g/m2,2,0.25,2.8,36.0,1.562,77.2,5.77,Table S3 and S2 fits
+Drewnick 2021,cotton jersey 265 g/m2,2,0.25,5.3,29.9,1.427,130.5,2.73,Table S3 and S2 fits
+Drewnick 2021,cotton jersey 265 g/m2,2,0.25,9.1,25.5,1.341,202.6,1.45,Table S3 and S2 fits
+Drewnick 2021,cotton jersey 265 g/m2,2,0.25,12.9,23.6,1.309,268.7,1.0,Table S3 and S2 fits
+Drewnick 2021,cotton jersey 265 g/m2,2,0.25,25.4,22.4,1.288,464.0,0.55,Table S3 and S2 fits
+Drewnick 2021,molleton 182 g/m2,2,0.25,2.8,28.7,1.402,19.5,17.35,Table S3 and S2 fits
+Drewnick 2021,molleton 182 g/m2,2,0.25,5.3,24.5,1.325,37.5,7.51,Table S3 and S2 fits
+Drewnick 2021,molleton 182 g/m2,2,0.25,9.1,21.0,1.266,66.5,3.54,Table S3 and S2 fits
+Drewnick 2021,molleton 182 g/m2,2,0.25,12.9,19.2,1.238,96.8,2.21,Table S3 and S2 fits
+Drewnick 2021,molleton 182 g/m2,2,0.25,25.4,17.7,1.215,201.9,0.96,Table S3 and S2 fits
+Drewnick 2021,cotton woven 139 g/m2,2,0.25,2.8,10.1,1.112,12.2,8.7,Table S3 and S2 fits
+Drewnick 2021,cotton woven 139 g/m2,2,0.25,5.3,8.1,1.089,24.2,3.52,Table S3 and S2 fits
+Drewnick 2021,cotton woven 139 g/m2,2,0.25,9.1,7.2,1.078,44.9,1.67,Table S3 and S2 fits
+Drewnick 2021,cotton woven 139 g/m2,2,0.25,12.9,7.0,1.075,67.7,1.07,Table S3 and S2 fits
+Drewnick 2021,cotton woven 139 g/m2,2,0.25,25.4,6.9,1.074,152.1,0.47,Table S3 and S2 fits
+Drewnick 2021,polyester 213 g/m2,2,0.25,2.8,14.1,1.164,19.3,7.87,Table S3 and S2 fits
+Drewnick 2021,polyester 213 g/m2,2,0.25,5.3,11.2,1.126,37.5,3.16,Table S3 and S2 fits
+Drewnick 2021,polyester 213 g/m2,2,0.25,9.1,9.1,1.1,67.1,1.42,Table S3 and S2 fits
+Drewnick 2021,polyester 213 g/m2,2,0.25,12.9,8.3,1.091,98.3,0.88,Table S3 and S2 fits
+Drewnick 2021,polyester 213 g/m2,2,0.25,25.4,7.8,1.085,207.9,0.39,Table S3 and S2 fits
+Rengasamy 2010,Dickies t-shirt 99% cotton,1,0.3,5.5,11.0,1.124,15.7,7.43,penetration read by eye off Fig 5c; dp Table 1 (mm water)
+Rengasamy 2010,Hanes t-shirt 100% cotton,1,0.3,5.5,12.0,1.136,15.7,8.15,penetration read by eye off Fig 5c; dp Table 1 (mm water)
+Rengasamy 2010,Faded Glory t-shirt 60/40 cotton/polyester,1,0.3,5.5,17.0,1.205,8.8,21.11,penetration read by eye off Fig 5c; dp Table 1 (mm water)
+Zhao 2020,cotton t-shirt knit 157 g/m2,1,NaCl photometric,not found,21.6,1.276,14.5,16.8,Table 1; paper prints Q=7.4 because it uses log10
+Zhao 2020,cotton sweater knit 360 g/m2,1,NaCl photometric,not found,25.9,1.349,17,17.62,Table 1; paper prints Q=7.6 because it uses log10
+PLOS ONE 2021 e0244626,cotton t-shirt knit 144 g/m2,1,"submicron, size-averaged",9,3.7,1.038,6,6.25,Table 1; efficiency SD 2.79 points
+PLOS ONE 2021 e0244626,blue jeans 401 g/m2,1,"submicron, size-averaged",9,40.5,1.681,197,2.64,Table 1
