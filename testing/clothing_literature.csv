@@ -46,3 +46,14 @@ Zhao 2020,cotton t-shirt knit 157 g/m2,1,NaCl photometric,not found,21.6,1.276,1
 Zhao 2020,cotton sweater knit 360 g/m2,1,NaCl photometric,not found,25.9,1.349,17,17.62,Table 1; paper prints Q=7.6 because it uses log10
 PLOS ONE 2021 e0244626,cotton t-shirt knit 144 g/m2,1,"submicron, size-averaged",9,3.7,1.038,6,6.25,Table 1; efficiency SD 2.79 points
 PLOS ONE 2021 e0244626,blue jeans 401 g/m2,1,"submicron, size-averaged",9,40.5,1.681,197,2.64,Table 1
+Bagheri 2021 (Binghamton),cotton jersey 6.5 oz/yd2,1,0.3-0.5,2,14.0,1.163,8.8,17.09,"efficiency read by eye off SI Fig S1; dp read as 30 Pa at 6.8 cm/s, scaled linearly to 2 cm/s; velocity from the preprint"
+Bagheri 2021 (Binghamton),cotton jersey 6.5 oz/yd2,1,0.5-1,2,18.0,1.22,8.8,22.49,"efficiency read by eye off SI Fig S1; dp read as 30 Pa at 6.8 cm/s, scaled linearly to 2 cm/s; velocity from the preprint"
+Cooper 1981 NUREG/CR-2272,shirt 60/40 cotton/polyester (thread count 46x45 per inch),8,0.407,1.5,21.8,1.279,27,9.11,Table 2.4 and dp table
+Cooper 1981 NUREG/CR-2272,shirt 60/40 cotton/polyester (thread count 46x45 per inch),8,0.407,5,21.3,1.271,90,2.66,Table 2.4 and dp table
+Cooper 1981 NUREG/CR-2272,shirt 60/40 cotton/polyester (thread count 46x45 per inch),8,0.407,15,17.6,1.214,291,0.67,Table 2.4 and dp table
+Cooper 1981 NUREG/CR-2272,shirt 60/40 cotton/polyester (thread count 46x45 per inch),8,0.581,1.5,13.4,1.155,27,5.33,Table 2.4 and dp table
+Cooper 1981 NUREG/CR-2272,shirt 60/40 cotton/polyester (thread count 46x45 per inch),8,0.581,5,14.9,1.175,90,1.79,Table 2.4 and dp table
+Cooper 1981 NUREG/CR-2272,shirt 60/40 cotton/polyester (thread count 46x45 per inch),8,0.581,15,10.1,1.112,291,0.37,Table 2.4 and dp table
+Cooper 1981 NUREG/CR-2272,shirt 60/40 cotton/polyester (thread count 46x45 per inch),8,0.884,1.5,25.3,1.339,27,10.8,Table 2.4 and dp table
+Cooper 1981 NUREG/CR-2272,shirt 60/40 cotton/polyester (thread count 46x45 per inch),8,0.884,5,28.3,1.395,90,3.7,Table 2.4 and dp table
+Cooper 1981 NUREG/CR-2272,shirt 60/40 cotton/polyester (thread count 46x45 per inch),8,0.884,15,45.7,1.842,291,2.1,Table 2.4 and dp table
